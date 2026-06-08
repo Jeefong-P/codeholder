@@ -11,8 +11,8 @@ The transmitter (`tx_finalcode.ino`) bridges UART data from an STM32 microcontro
 
 | Role | Board | Radio |
 |---|---|---|
-| Transmitter | ESP32-S3 Dev Module | SX1262 (external, wired via SPI) |
-| Ground Station | ESP32-S3 Dev Module | SX1262 (external, wired via SPI) |
+| Transmitter | ESP32-S3 Dev Module | SX1262 |
+| Ground Station | ESP32-S3 Dev Module | SX1262  |
 
 The transmitter also connects to an **STM32** via UART2 (RX: GPIO 45, TX: GPIO 46) to receive sensor data.
 
